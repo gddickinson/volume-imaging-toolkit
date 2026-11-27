@@ -1,0 +1,26 @@
+[project]
+name = "volume-imaging-toolkit"
+version = "0.1.0"
+description = "3-D microscopy analysis for light-sheet and confocal stacks: deskewing, stripe removal, resampling, stitching, multiview fusion, 3-D deconvolution, segmentation and tracking."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "George Dickinson" }]
+
+[project.scripts]
+volkit = "volkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["volkit*"]
+
+[tool.setuptools.package-data]
+"volkit.web" = ["static/*", "static/**/*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
