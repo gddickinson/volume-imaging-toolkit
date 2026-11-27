@@ -12,7 +12,7 @@ the web app (port 8272), the static demo site and the tests.
 | `docs/img/` | Screenshots used by the README |
 | `ROADMAP.md`, `SESSION_LOG.md`, `CLAUDE.md` | Plans, dated log, instructions for Claude |
 | `run_web.py` | Start the local web app (http://127.0.0.1:8272) |
-| `app.sh`, `start.sh`, `stop.sh` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed |
+| `app.sh`, `start.sh`, `stop.sh`, `Start.command`, `Stop.command` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed; the `.command` files are the macOS double-click versions |
 | `scripts/build_static.py` | Export the static demo site (real API responses as JSON) |
 | `scripts/screenshots.py` | Playwright smoke test and README screenshots |
 
